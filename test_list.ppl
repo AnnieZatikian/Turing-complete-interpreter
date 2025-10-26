@@ -1,0 +1,6 @@
+myList = [1, 2, 3]
+print myList[0]
+myList.push(4)
+print myList[3]
+myList.remove(1)
+print myList[1]

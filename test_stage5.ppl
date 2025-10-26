@@ -1,0 +1,16 @@
+is_running = true
+shopping_list = ""
+
+while (is_running == true) {
+  item = input("Add an item to the shopping list:")
+
+  if (item == "") {
+    is_running = false
+  } else { 
+    shopping_list = shopping_list + ", " + item
+    }
+    
+}
+
+print shopping_list
+

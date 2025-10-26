@@ -1,0 +1,40 @@
+Mini Language Interpreter - BUILD.txt
+
+This file provides instructions on how to build and run the project from source
+using software available on the Azure virtual machine instance.
+
+
+------------------------------------------------------------
+ FILE STRUCTURE:
+------------------------------------------------------------
+- main.py              ← Entry point to the interpreter
+- interpreter.py       ← Executes parsed AST
+- parser.py            ← Converts tokens to AST nodes
+- scanner_lexer.py     ← Tokenizes the source code
+- ast_nodes.py         ← AST node definitions
+- token_def.py         ← Token types and representation
+- error.py             ← Custom error types
+- *.ppl                ← Example program scripts
+- README.md            ← Language documentation
+- BUILD.txt            ← This file
+
+------------------------------------------------------------
+HOW TO RUN:
+------------------------------------------------------------
+
+Run from file:
+> python main.py example.ppl
+
+Run interactively (REPL):
+> python main.py
+
+Example:
+> python main.py test_list.ppl
+
+------------------------------------------------------------
+NOTES:
+------------------------------------------------------------
+- Make sure your current directory includes all source files.
+- You can create and run your own `.ppl` programs using supported language features.
+- See README.md for full language feature list and syntax examples.
+
